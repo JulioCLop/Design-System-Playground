@@ -1,0 +1,246 @@
+.ds-tokens {
+  max-width: 100%;
+}
+
+.ds-token-group {
+  margin-bottom: 2rem;
+}
+
+.ds-token-group-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #171717;
+  margin: 0 0 1rem 0;
+}
+
+.ds-color-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ds-color-swatch {
+  border: 1px solid #e5e5e5;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.ds-color-swatch-preview {
+  width: 100%;
+  height: 80px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.ds-color-swatch-info {
+  padding: 0.75rem;
+}
+
+.ds-color-swatch-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #171717;
+  margin-bottom: 0.25rem;
+}
+
+.ds-color-swatch-value {
+  font-size: 0.75rem;
+  color: #525252;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.ds-typography-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ds-typography-item {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.ds-typography-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ds-typography-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #525252;
+  margin-bottom: 0.5rem;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.ds-spacing-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ds-spacing-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem;
+  background-color: #fafafa;
+  border-radius: 0.375rem;
+}
+
+.ds-spacing-label {
+  font-weight: 500;
+  min-width: 3rem;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.ds-spacing-value {
+  font-size: 0.875rem;
+  color: #525252;
+  min-width: 5rem;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.ds-spacing-visual {
+  border-radius: 0.25rem;
+}
+
+.ds-shadow-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.ds-shadow-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ds-shadow-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #525252;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.ds-shadow-preview {
+  padding: 2rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 0.5rem;
+  text-align: center;
+  font-weight: 500;
+}
+
+.ds-radius-demo {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.ds-radius-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ds-radius-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #525252;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.ds-radius-value {
+  font-size: 0.75rem;
+  color: #737373;
+  font-family: 'SF Mono', Monaco, monospace;
+}
+
+.ds-radius-preview {
+  width: 80px;
+  height: 80px;
+  margin-top: 0.5rem;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .ds-color-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .ds-shadow-demo {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+  }
+
+  .ds-radius-demo {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .ds-token-group {
+    margin-bottom: 1.5rem;
+  }
+
+  .ds-token-group-title {
+    font-size: 1.125rem;
+  }
+
+  .ds-color-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .ds-color-swatch-preview {
+    height: 60px;
+  }
+
+  .ds-color-swatch-info {
+    padding: 0.5rem;
+  }
+
+  .ds-color-swatch-name {
+    font-size: 0.8125rem;
+  }
+
+  .ds-color-swatch-value {
+    font-size: 0.6875rem;
+  }
+
+  .ds-typography-item {
+    padding-bottom: 1rem;
+  }
+
+  .ds-spacing-item {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .ds-spacing-label,
+  .ds-spacing-value {
+    min-width: auto;
+  }
+
+  .ds-shadow-demo {
+    grid-template-columns: 1fr;
+  }
+
+  .ds-shadow-preview {
+    padding: 1.5rem;
+  }
+
+  .ds-radius-demo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ds-radius-preview {
+    width: 60px;
+    height: 60px;
+  }
+}

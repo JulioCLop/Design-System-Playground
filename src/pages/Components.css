@@ -1,0 +1,48 @@
+.ds-components {
+  max-width: 100%;
+}
+
+.ds-component-demo {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.ds-component-variants {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ds-component-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #171717;
+  margin: 0;
+}
+
+.ds-component-showcase {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+/* Responsive styles */
+@media (max-width: 640px) {
+  .ds-component-demo {
+    gap: 1.5rem;
+  }
+
+  .ds-component-variants {
+    gap: 0.75rem;
+  }
+
+  .ds-component-subtitle {
+    font-size: 0.9375rem;
+  }
+
+  .ds-component-showcase {
+    gap: 0.75rem;
+  }
+}
